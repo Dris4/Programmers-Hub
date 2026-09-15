@@ -2,7 +2,7 @@ import java.util.Stack;
 
 class Solution {
     boolean solution(String s) {
-        Stack<Character> c_stack = new Stack<>();
+        Stack<Character> c_stack = new Stack<>(); //사실 int형으로 '('개수만 카운트해도 된다.
         
         for(int i=0; i<s.length(); i++){
             char s_c = s.charAt(i);
