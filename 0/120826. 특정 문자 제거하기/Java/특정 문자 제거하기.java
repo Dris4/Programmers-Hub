@@ -4,7 +4,7 @@ class Solution {
         
         for(int i=0;i<my_string.length(); i++){
             char c = my_string.charAt(i);
-            if(c != letter.charAt(0)){
+            if(!letter.equals(c+"")){
                 answer += c;
             }
         }
