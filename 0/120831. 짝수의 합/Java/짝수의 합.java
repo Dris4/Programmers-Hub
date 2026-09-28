@@ -1,10 +1,8 @@
 class Solution {
     public int solution(int n) {
         int answer = 0;
-        while(n --> 0){
-            if((n+1)%2==0){
-                answer += n+1;
-            }
+        for(int i=2; i<=n; i+=2){
+            answer += i;
         }
         return answer;
     }
