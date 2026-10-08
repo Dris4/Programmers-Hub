@@ -1,6 +1,6 @@
 class Solution {
     public int solution(int[] numbers, int target) {
-        int height = (int)Math.pow(2, numbers.length);
+        int height = 1 << numbers.length;
         int width = numbers.length;
         boolean[][] graph = new boolean[height][width];
         
