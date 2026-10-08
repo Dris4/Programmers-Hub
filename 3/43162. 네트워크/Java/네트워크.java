@@ -14,7 +14,6 @@ class Solution {
         return answer;
     }
     
-    
     public void DFS(int y, int[][] computers){
         is_visited[y] = true;
         
@@ -24,7 +23,4 @@ class Solution {
             }   
         }
     }
-    
-    
-    
 }
