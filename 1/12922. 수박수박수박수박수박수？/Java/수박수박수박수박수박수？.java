@@ -2,7 +2,7 @@ import java.util.*;
 
 class Solution {
     public String solution(int n) {
-        StringBuilder sb = new StringBuilder();
+        StringBuilder sb = new StringBuilder(n);
         for(int i=0; i<n/2; i++){
             sb.append("수박");
         }
