@@ -14,6 +14,10 @@ class Solution {
                 continue;
             }
             
+            if(!Character.isLetter(s_arr[i])){
+                continue;
+            }
+            
             if(count%2==0){
                 s_arr[i] = (char)(s_arr[i]-32);
             }
