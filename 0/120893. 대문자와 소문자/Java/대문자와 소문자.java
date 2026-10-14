@@ -6,16 +6,17 @@ class Solution {
         
         for(int i=0; i<my_string.length(); i++){
             char c = my_string.charAt(i);
-            if(65 <= c && c <= 90){
-                sb.append((char)(c + 32));
+            if('A' <= c && c <= 'Z'){
+                sb.append((char)(c + ' '));
             }
-            else if(97 <= c && c <= 122){
-                sb.append((char)(c - 32));
+            else if('a' <= c && c <= 'z'){
+                sb.append((char)(c - ' '));
             }
             else{
                 sb.append(c);
             }
         }
+        
         return sb.toString();
     }
 }
