@@ -1,17 +1,18 @@
-import java.util.*;
-
 class Solution {
     public int[] solution(int n, int[] numlist) {
-        List<Integer> list = new ArrayList<>();
+        int count = 0;
         for(int i : numlist){
             if(i % n == 0){
-                list.add(i);
+                count++;
             }
         }
         
-        int[] answer = new int[list.size()];
-        for(int i=0; i<list.size(); i++){
-            answer[i] = list.get(i);
+        int[] answer = new int[count];
+        int index = 0;
+        for(int i=0; i<numlist.length; i++){
+            if(numlist[i] % n == 0){
+                answer[index++] = numlist[i];
+            }
         }
         return answer;
     }
