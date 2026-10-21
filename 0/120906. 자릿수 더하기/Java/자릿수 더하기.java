@@ -1,9 +1,9 @@
 class Solution {
     public int solution(int n) {
-        String n_str = n + "";
         int answer = 0;
-        for(int i=0; i<n_str.length(); i++){
-            answer += (int)(n_str.charAt(i) - '0');
+        while(n > 0){
+            answer += n%10;
+            n /= 10;
         }
         return answer;
     }
