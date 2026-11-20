@@ -5,8 +5,7 @@ class Solution {
         int index = 1;
         answer[0] = num_list[0];
         for(int i=1; i<num_list.length; i++){
-            count++;
-            if(count == n){
+            if(++count == n){
                 answer[index++] = num_list[i];
                 count = 0;
             }
