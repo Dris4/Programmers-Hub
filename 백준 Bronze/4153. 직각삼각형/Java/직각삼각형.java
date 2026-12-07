@@ -1,26 +1,27 @@
-import java.util.*;
 import java.io.*;
+import java.util.*;
 
 public class Main {
     public static void main(String[] args) throws IOException {
         BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
-        StringBuilder sb = new StringBuilder();
-
-        while (true) {
-            StringTokenizer st = new StringTokenizer(br.readLine());
-            int[] sides = new int[3];
-            sides[0] = Integer.parseInt(st.nextToken());
-            sides[1] = Integer.parseInt(st.nextToken());
-            sides[2] = Integer.parseInt(st.nextToken());
-            if(sides[0]==0 && sides[1]==0 && sides[2]==0){break;}
-
-            Arrays.sort(sides);
-            if ((long)sides[0]*sides[0] + (long)sides[1]*sides[1] == (long)sides[2]*sides[2]) {
-                sb.append("right").append("\n");
-            } else {
-                sb.append("wrong").append("\n");
+        StringTokenizer st;
+        int[] arr;
+        while(true){
+            st = new StringTokenizer(br.readLine());
+            arr = new int[]{
+                Integer.parseInt(st.nextToken()), 
+                Integer.parseInt(st.nextToken()), 
+                Integer.parseInt(st.nextToken())
+            };
+			if(arr[0] == 0){break;}
+            
+            Arrays.sort(arr);
+            if(arr[2]*arr[2] == arr[0]*arr[0] + arr[1]*arr[1]){
+                System.out.println("right");
+            }
+            else{
+                System.out.println("wrong");
             }
         }
-        System.out.print(sb);
     }
 }
